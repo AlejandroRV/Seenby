@@ -1,0 +1,71 @@
+/*
+ * Seenby design tokens.
+ *
+ * The interface is strictly black, white and grey. Colour is reserved for the
+ * platform previews, so the thing being inspected is the only coloured object
+ * on screen. Status is carried by shape and weight, never by hue.
+ *
+ * Components use the semantic tokens (--sb-bg, --sb-fg, …), not the raw ramp.
+ */
+:root {
+  color-scheme: light dark;
+
+  /* Raw ramp */
+  --sb-black: #000;
+  --sb-white: #fff;
+  --sb-grey-100: #f3f3f3;
+  --sb-grey-200: #e2e2e2;
+  --sb-grey-400: #a3a3a3;
+  --sb-grey-600: #666;
+  --sb-grey-800: #2a2a2a;
+  --sb-grey-900: #161616;
+
+  /* Semantic colour */
+  --sb-bg: var(--sb-white);
+  --sb-fg: var(--sb-black);
+  --sb-fg-muted: var(--sb-grey-600);
+  --sb-fg-faint: var(--sb-grey-400);
+  --sb-line: var(--sb-grey-200);
+  --sb-fill: var(--sb-grey-100);
+
+  /* Type */
+  --sb-font-sans: "Instrument Sans Variable", system-ui, sans-serif;
+  --sb-font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --sb-text-xs: 11px;
+  --sb-text-sm: 12px;
+  --sb-text-md: 13px;
+  --sb-text-lg: 15px;
+  --sb-text-xl: 20px;
+  --sb-text-display: 32px;
+  --sb-leading-tight: 1.15;
+  --sb-leading: 1.45;
+
+  /* Space: a 4px grid */
+  --sb-space-1: 4px;
+  --sb-space-2: 8px;
+  --sb-space-3: 12px;
+  --sb-space-4: 16px;
+  --sb-space-5: 24px;
+  --sb-space-6: 32px;
+
+  /* Shape */
+  --sb-radius-sm: 4px;
+  --sb-radius-md: 8px;
+  --sb-radius-full: 999px;
+  --sb-border: 1px solid var(--sb-line);
+
+  /* Motion */
+  --sb-duration: 120ms;
+  --sb-ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sb-bg: var(--sb-black);
+    --sb-fg: var(--sb-white);
+    --sb-fg-muted: var(--sb-grey-400);
+    --sb-fg-faint: var(--sb-grey-600);
+    --sb-line: var(--sb-grey-800);
+    --sb-fill: var(--sb-grey-900);
+  }
+}
