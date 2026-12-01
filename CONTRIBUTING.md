@@ -43,6 +43,10 @@ docs: explain how to add a platform
 
 Mark a breaking change with `!` after the type or a `BREAKING CHANGE:` footer.
 
+## Security
+
+Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md), not in a public issue.
+
 ## Reporting a wrong preview
 
-Platforms change their link cards without notice. If a Seenby preview does not match the real thing, open an issue with the URL, a screenshot of the real card and the platform. That is the most useful kind of report this project can get.
+Platforms change their link cards without notice. If a Seenby preview does not match the real thing, open a "Wrong preview" issue with the URL, a screenshot of the real card and the platform. That is the most useful kind of report this project can get.

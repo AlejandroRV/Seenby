@@ -1,0 +1,35 @@
+name: Wrong preview
+description: A Seenby preview does not match what the platform really shows.
+labels: [preview]
+body:
+  - type: markdown
+    attributes:
+      value: Platforms change their link cards without notice, so these reports are what keeps Seenby accurate. Thank you.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [X, Facebook, LinkedIn, Slack, Discord, WhatsApp, Google, Other]
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page address
+      placeholder: https://example.com/page
+    validations:
+      required: true
+  - type: textarea
+    id: real
+    attributes:
+      label: What the platform really shows
+      description: Attach a screenshot of the real card and say when you took it.
+    validations:
+      required: true
+  - type: textarea
+    id: seenby
+    attributes:
+      label: What Seenby shows
+      description: Attach a screenshot of the Seenby preview for the same page.
+    validations:
+      required: true

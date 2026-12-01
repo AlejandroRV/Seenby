@@ -1,0 +1,31 @@
+name: Bug report
+description: Something in Seenby is broken or behaves unexpectedly.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page address
+      description: The page you were inspecting, if you can share it.
+      placeholder: https://example.com/page
+  - type: input
+    id: versions
+    attributes:
+      label: Seenby and Chrome versions
+      description: Both are shown on chrome://extensions and chrome://version.
+      placeholder: Seenby 0.1.0, Chrome 131
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Console errors
+      description: Right-click inside the side panel, choose Inspect and copy anything red from the Console.
+      render: text
