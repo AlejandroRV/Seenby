@@ -1,0 +1,94 @@
+/* Layout for the side panel. Component styling lives in src/ui. */
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  max-width: 560px;
+  margin: 0 auto;
+}
+.panel__header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: var(--sb-space-3) var(--sb-space-4) 0;
+  background: var(--sb-bg);
+}
+.panel__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sb-space-2);
+  margin-bottom: var(--sb-space-2);
+}
+.panel__page {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--sb-fg-muted);
+  font-size: var(--sb-text-sm);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.panel__main {
+  flex: 1;
+  padding: var(--sb-space-4);
+}
+.panel__footer {
+  position: sticky;
+  bottom: 0;
+  padding: var(--sb-space-3) var(--sb-space-4);
+  border-top: var(--sb-border);
+  background: var(--sb-bg);
+}
+.panel__notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sb-space-3);
+  margin-bottom: var(--sb-space-4);
+  padding: var(--sb-space-2) var(--sb-space-3);
+  border: var(--sb-border);
+  border-radius: var(--sb-radius-md);
+  font-size: var(--sb-text-sm);
+}
+
+/* The one loud element: the sentence that names who is looking. */
+.seen-by {
+  margin-bottom: var(--sb-space-4);
+  font-size: var(--sb-text-display);
+  font-weight: 620;
+  line-height: var(--sb-leading-tight);
+  letter-spacing: -0.03em;
+}
+.view > .sb-choice {
+  margin-bottom: var(--sb-space-4);
+}
+.view > .sb-specimen {
+  margin-bottom: var(--sb-space-5);
+}
+
+/* A fallback chain: the sources a platform tries, in order. */
+.chain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sb-space-1);
+  margin-top: var(--sb-space-1);
+  color: var(--sb-fg-faint);
+  font-size: var(--sb-text-xs);
+}
+.chain__empty {
+  color: var(--sb-fg-muted);
+  text-decoration: line-through;
+}
+
+.tag-value {
+  display: block;
+  color: var(--sb-fg-muted);
+}
+.fix {
+  margin-top: var(--sb-space-1);
+}
+.fix::before {
+  content: "Fix: ";
+  font-weight: 600;
+}
