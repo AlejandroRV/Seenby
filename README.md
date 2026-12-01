@@ -6,8 +6,6 @@ See how your page is seen by social networks and AI agents.
 
 Seenby is a Chrome extension that opens in the side panel and inspects the page you are on. It draws the link preview each platform would show, explains which tag every value came from, and checks what AI crawlers and agents can read. Everything runs in your browser; nothing is sent to a server.
 
-> Status: early development (v0.1). Not yet on the Chrome Web Store.
-
 ## What it does
 
 - **Previews.** Link cards for X, Facebook, LinkedIn, Slack, Discord, WhatsApp and Google results.
